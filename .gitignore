@@ -1,0 +1,28 @@
+# Flutter/Dart
+.dart_tool/
+.build/
+.packages
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+*.g.dart
+
+# OS
+.DS_Store
+Thumbs.db
